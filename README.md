@@ -24,9 +24,9 @@ Zamanlayıcı ve klavye olaylarını kullanan, Flappy Bird benzeri bir Windows F
 - `Bird`, `Pipe`, `GameState`, `GameEngine` sınıflarıyla nesne tabanlı yapı
 
 ## Ekran Görüntüleri
-![Oyun ekranı](screenshots/ekran1.png)
+c:\Users\Selim\OneDrive\Resimler\Screenshots\Ekran görüntüsü 2026-11-27 011252.png
 
-![Game Over ekranı](screenshots/ekran2.png)
+c:\Users\Selim\OneDrive\Resimler\Screenshots\Ekran görüntüsü 2026-11-27 011252.png
 
 ## Bilinen Sınırlamalar / Geliştirme Notları
 - Oyun alanı sabit boyutludur.
@@ -34,6 +34,6 @@ Zamanlayıcı ve klavye olaylarını kullanan, Flappy Bird benzeri bir Windows F
 - Hız sabittir.
 
 ## Öğrenci Bilgileri
-- Ad Soyad: _(doldurulacak)_
-- Öğrenci Numarası: _(doldurulacak)_
+- Ad Soyad: Selim Yağbasan
+- Öğrenci Numarası: 250541111
 - Ders: Nesne Tabanlı Programlama (YMH 219)
