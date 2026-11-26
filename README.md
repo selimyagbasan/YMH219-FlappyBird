@@ -24,10 +24,9 @@ Zamanlayıcı ve klavye olaylarını kullanan, Flappy Bird benzeri bir Windows F
 - `Bird`, `Pipe`, `GameState`, `GameEngine` sınıflarıyla nesne tabanlı yapı
 
 ## Ekran Görüntüleri
-c:\Users\Selim\OneDrive\Resimler\Screenshots\Ekran görüntüsü 2026-11-27 011252.png
+![alt text](<Ekran görüntüsü 2026-11-27 011252.png>)
 
-c:\Users\Selim\OneDrive\Resimler\Screenshots\Ekran görüntüsü 2026-11-27 011252.png
-
+![alt text](<Ekran görüntüsü 2026-11-27 011309.png>)
 ## Bilinen Sınırlamalar / Geliştirme Notları
 - Oyun alanı sabit boyutludur.
 - En yüksek skor saklanmaz.
